@@ -13,6 +13,7 @@
 5. [[Responsive Design|レスポンシブ対応]]
 6. [[Deployment|デプロイメント]]
 7. [[Troubleshooting|トラブルシューティング]]
+8. [[Amazon Q CLI Usage|Amazon Q CLI活用ポイント]] ⭐ **NEW**
 
 ## 🚀 完成したアプリケーション
 
